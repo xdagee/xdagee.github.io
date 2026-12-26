@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="payall">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1f1f1f" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#0a0a0a"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect x="80" y="96" width="56" height="4" fill="#DC2626"/>
+  <text x="152" y="104" fill="#DC2626" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" letter-spacing="3">MOBILE APP DESIGN</text>
+  <text x="80" y="265" fill="#ffffff" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">payall</text>
+  <text x="80" y="330" fill="#a3a3a3" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="26" font-weight="400">Unified cashless mobile payment experience for local community shops</text>
+  <rect x="80" y="495" width="190" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="175.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">Flutter &amp; Figma</text><rect x="286" y="495" width="180" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="376.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">Local Commerce</text><rect x="482" y="495" width="200" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="582.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">User-Centered UX</text>
+  <text x="1120" y="610" text-anchor="end" fill="#525252" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">PB<tspan fill="#DC2626">.</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="AITI-KACE National R&amp;D">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1f1f1f" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#0a0a0a"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect x="80" y="96" width="56" height="4" fill="#2563EB"/>
+  <text x="152" y="104" fill="#2563EB" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RESEARCH &amp; DEVELOPMENT</text>
+  <text x="80" y="265" fill="#ffffff" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">AITI-KACE National R&amp;D</text>
+  <text x="80" y="330" fill="#a3a3a3" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="26" font-weight="400">Digital capacity building, eTransform/World Bank training &amp; HR systems</text>
+  <rect x="80" y="495" width="160" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="160.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">National ICT</text><rect x="256" y="495" width="200" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="356.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">Systems Analysis</text><rect x="472" y="495" width="150" height="42" rx="21" fill="#171717" stroke="#262626" stroke-width="1.5"/><text x="547.0" y="521" text-anchor="middle" fill="#e5e5e5" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500">Applied R&amp;D</text>
+  <text x="1120" y="610" text-anchor="end" fill="#525252" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">PB<tspan fill="#2563EB">.</tspan></text>
+</svg>

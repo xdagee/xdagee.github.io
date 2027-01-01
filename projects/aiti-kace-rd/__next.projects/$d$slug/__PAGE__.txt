@@ -14,5 +14,5 @@
 <span class="line"><span style="color:#9ECBFF">  "STEMAIDE Africa"</span><span style="color:#E1E4E8">,</span></span>
 <span class="line"><span style="color:#9ECBFF">  "IoT Network Hub Africa"</span><span style="color:#E1E4E8">,</span></span>
 <span class="line"><span style="color:#9ECBFF">  "Technology advancement"</span><span style="color:#E1E4E8">,</span></span>
-<span class="line"><span style="color:#E1E4E8">];</span></span></code></pre>0:{"buildId":"P2Jom9qdbwoSJYM0VOwpz","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"aiti-kace-rd","highlightedCodeHtml":"$3"}],[["$","script","script-0",{"src":"/_next/static/chunks/e36fa9c8f404c126.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+<span class="line"><span style="color:#E1E4E8">];</span></span></code></pre>0:{"buildId":"LkcpyzqW8Pl5-nKRwzsNV","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"aiti-kace-rd","highlightedCodeHtml":"$3"}],[["$","script","script-0",{"src":"/_next/static/chunks/e36fa9c8f404c126.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
 6:null

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="10" fill="#0c0a07"/>
+  <text x="30" y="43" text-anchor="middle" fill="#f0ede9" font-family="system-ui,-apple-system,Helvetica Neue,sans-serif" font-size="31" font-weight="700" letter-spacing="-2">PB<tspan fill="#f05b54">.</tspan></text>
+</svg>

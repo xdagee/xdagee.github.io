@@ -1,0 +1,21 @@
+{
+  "name": "Prince Boateng Asare — Portfolio",
+  "short_name": "PB.",
+  "description": "AI Technical Fellow, CEO of STEMAIDE Africa, and 3x founder organizing chaos into logical systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0a07",
+  "theme_color": "#0c0a07",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

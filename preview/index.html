@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="executive">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("pba-color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content =
+        savedScheme === "light" || savedScheme === "dark" ? savedScheme : "light dark";
+      const savedMode = localStorage.getItem("pba-mode");
+      if (savedMode === "technical" || savedMode === "executive") {
+        document.documentElement.dataset.mode = savedMode;
+      }
+    } catch (_) {}
+  </script>
+  <title>Prince Boateng Asare — Creative Directing Reformer</title>
+  <meta name="description" content="Portfolio preview of Prince Boateng Asare — AI Technical Fellow, 3x Founder, CEO of STEMAIDE Africa, and UI/UX Specialist organizing chaos into logical systems.">
+
+  <!-- Staging Protection: NEVER rely on robots.txt alone to block staging indexing -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Canonical URL Strategy:
+       - STAGING (current): self-canonical keeps noindex + canonical coherent (no mixed signals).
+       - PRODUCTION CUTOVER: replace canonical & og:url with "https://xdagee.github.io/",
+         switch og:image/twitter:image to production path, and remove the noindex meta tag. -->
+  <link rel="canonical" href="https://xdagee.github.io/preview/">
+
+  <!-- Browser Chrome Theme Colors & Icons -->
+  <meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0a07" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" href="../favicon.ico" sizes="256x256" type="image/x-icon">
+
+  <!-- Open Graph Metadata (fallback homepage image preserved at /images/og-image.png) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Prince Boateng Asare">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://xdagee.github.io/preview/">
+  <meta property="og:title" content="Prince Boateng Asare — Creative Directing Reformer">
+  <meta property="og:description" content="AI Technical Fellow, CEO of STEMAIDE Africa, and 3x Founder designing AI-enabled platforms, accessible marketplaces, and STEM programs across Africa.">
+  <meta property="og:image" content="https://xdagee.github.io/preview/assets/og/home.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Prince Boateng Asare portfolio card — Creative Directing Reformer, 7+ years ICT and UX, 500+ youth trained, AAA+ accessibility craft">
+
+  <!-- X / Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@iamprinceba">
+  <meta name="twitter:creator" content="@iamprinceba">
+  <meta name="twitter:title" content="Prince Boateng Asare — Creative Directing Reformer">
+  <meta name="twitter:description" content="AI Technical Fellow, CEO of STEMAIDE Africa, and 3x Founder designing AI-enabled platforms, accessible marketplaces, and STEM programs across Africa.">
+  <meta name="twitter:image" content="https://xdagee.github.io/preview/assets/og/home.png">
+  <meta name="twitter:image:alt" content="Prince Boateng Asare portfolio card — Creative Directing Reformer, 7+ years ICT and UX, 500+ youth trained, AAA+ accessibility craft">
+
+  <!-- Consolidated Structured Data (@graph: Person + WebSite) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://xdagee.github.io/#person",
+        "name": "Prince Boateng Asare",
+        "url": "https://xdagee.github.io/",
+        "email": "mailto:maprincegee@gmail.com",
+        "image": "https://xdagee.github.io/preview/assets/og/home.png",
+        "jobTitle": "AI Technical Fellow & UI/UX Specialist",
+        "description": "Creative Directing Reformer, CEO and Co-Founder of STEMAIDE Africa, and 3x founder organizing chaos into logical systems.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "STEMAIDE Africa"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Staffordshire University" },
+          { "@type": "EducationalOrganization", "name": "Ghana-India Kofi Annan Centre of Excellence in ICT" },
+          { "@type": "EducationalOrganization", "name": "University College London" }
+        ],
+        "knowsAbout": [
+          "UI/UX Design",
+          "Design Systems",
+          "AI Product Design",
+          "Flutter",
+          "TypeScript",
+          "Next.js",
+          "Accessibility (WCAG AA/AAA)",
+          "STEM Education"
+        ],
+        "sameAs": [
+          "https://github.com/xdagee",
+          "https://www.linkedin.com/in/prince-boateng-asare",
+          "https://x.com/iamprinceba",
+          "https://www.instagram.com/iamprinceba",
+          "https://www.facebook.com/iamprinceba"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://xdagee.github.io/#website",
+        "url": "https://xdagee.github.io/",
+        "name": "Prince Boateng Asare",
+        "description": "Portfolio and case studies of Prince Boateng Asare — Creative Directing Reformer.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://xdagee.github.io/#person" }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page-shell">
+    <!-- Persistent Editorial Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-mark" aria-label="Prince Boateng Asare — Home">
+          <span class="brand-monogram">PB<span class="brand-period">.</span></span>
+          <span class="brand-name">Prince Boateng Asare</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="#work">Work</a>
+          <a class="nav-link" href="#methodology">Methodology</a>
+          <a class="nav-link" href="#design-lab">Design Lab</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#insights">Insights</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="mode-switch" role="group" aria-label="Portfolio perspective mode">
+            <span class="mode-switch-thumb" aria-hidden="true"></span>
+            <button type="button" class="mode-btn" data-mode-trigger="executive" aria-pressed="true">
+              <span class="mode-label-short">Exec</span>
+              <span class="mode-label-full">Executive</span>
+            </button>
+            <button type="button" class="mode-btn" data-mode-trigger="technical" aria-pressed="false">
+              <span class="mode-label-short">Tech</span>
+              <span class="mode-label-full">Technical</span>
+            </button>
+          </div>
+
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme">
+            <span class="theme-icon-dark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </span>
+            <span class="theme-icon-light" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </span>
+          </button>
+
+          <button type="button" class="icon-btn menu-btn" id="mobile-menu-open" aria-label="Open navigation menu" aria-controls="mobile-nav-dialog">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 00 / Hero — Asymmetric Swiss Editorial -->
+      <section class="hero" id="top" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-main">
+              <div class="hero-meta-row">
+                <span class="status-dot-wrap">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Available for projects
+                </span>
+                <span class="only-executive">AI Technical Fellow &middot; 3&times; Founder</span>
+                <span class="only-technical mono">mode=TECHNICAL // next&middot;ts&middot;flutter&middot;ai</span>
+                <span class="tabular">Accra &middot; Global</span>
+              </div>
+
+              <h1 id="hero-heading" class="hero-title">
+                Prince Boateng <br>Asare<span class="accent-dot">.</span>
+              </h1>
+
+              <p class="hero-lead only-executive">
+                Organizing chaos into logic. I design and ship AI-enabled platforms, accessible marketplaces, and STEM programs that move measurable outcomes across Africa.
+              </p>
+              <p class="hero-lead only-technical">
+                Architecting dual-mode design systems, Flutter mobile clients, and WCAG AAA+ web interfaces. Toggle Executive mode above for ROI outcomes and leadership context.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#work" class="btn btn-primary">
+                  View Selected Work
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Start a Conversation</a>
+                <a href="../resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                  Resume PDF
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Rail Specimen: Psychometric Profile / Personality Store -->
+            <aside class="hero-rail specimen-panel" aria-label="Profile telemetry">
+              <div class="specimen-head">
+                <span class="only-executive">Psychometric Profile</span>
+                <span class="only-technical">src/store/personality.ts</span>
+                <span class="specimen-tag only-executive">EXEC</span>
+                <span class="specimen-tag only-technical">TECH</span>
+              </div>
+
+              <div class="specimen-body only-executive is-block">
+                <p class="specimen-title">Creative Directing Reformer</p>
+                <div class="trait-list">
+                  <div class="trait-row">
+                    <div class="trait-meta">
+                      <span>Directing</span>
+                      <span class="trait-score">81%</span>
+                    </div>
+                    <div class="trait-track" role="meter" aria-label="Directing score" aria-valuenow="81" aria-valuemin="0" aria-valuemax="100">
+                      <div class="trait-fill" style="width: 81%"></div>
+                    </div>
+                  </div>
+                  <div class="trait-row">
+                    <div class="trait-meta">
+                      <span>Accommodating</span>
+                      <span class="trait-score">68%</span>
+                    </div>
+                    <div class="trait-track" role="meter" aria-label="Accommodating score" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                      <div class="trait-fill" style="width: 68%"></div>
+                    </div>
+                  </div>
+                  <div class="trait-row">
+                    <div class="trait-meta">
+                      <span>Analytical</span>
+                      <span class="trait-score">63%</span>
+                    </div>
+                    <div class="trait-track" role="meter" aria-label="Analytical score" aria-valuenow="63" aria-valuemin="0" aria-valuemax="100">
+                      <div class="trait-fill" style="width: 63%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="specimen-body only-technical is-block">
+                <pre class="code-preview"><code><span class="code-cm">// Dual-mode token pivot</span>
+<span class="code-kw">const</span> view = {
+  mode: <span class="code-kw">'TECHNICAL'</span>,
+  grid: <span class="code-kw">'12-col / 8px base'</span>,
+  color: <span class="code-kw">'OKLCH (chroma-js)'</span>,
+  motion: <span class="code-kw">'transform + opacity'</span>,
+  a11y: <span class="code-kw">'WCAG AA/AAA verified'</span>
+};</code></pre>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Measurable Impact Ledger -->
+          <div class="metrics-strip" role="region" aria-label="Key career metrics">
+            <div class="metric-cell">
+              <div class="metric-value">7+</div>
+              <div class="metric-label">Years ICT &amp; UX</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-value">500+</div>
+              <div class="metric-label">Youth Trained</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-value">3&times;</div>
+              <div class="metric-label">Startup Founder</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-value">AAA+</div>
+              <div class="metric-label">rawsrc Contrast</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / Selected Projects — Featured Spread + Editorial Ledger -->
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">01 / Selected Work</span>
+            <div class="section-title-group">
+              <h2 id="work-heading" class="section-title">Results &amp; Impact</h2>
+            </div>
+            <p class="section-lead only-executive">
+              Five engagements focused on measurable ROI, accessibility, and durable capacity building.
+            </p>
+            <p class="section-lead only-technical">
+              Filter by discipline or inspect any project drawer for system architecture, tooling, and trade-offs.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All <span class="tabular">&nbsp;(5)</span></button>
+            <button type="button" class="filter-btn" data-filter="ux" aria-pressed="false">UX &amp; Product</button>
+            <button type="button" class="filter-btn" data-filter="engineering" aria-pressed="false">Engineering</button>
+            <button type="button" class="filter-btn" data-filter="rd" aria-pressed="false">R&amp;D</button>
+            <button type="button" class="filter-btn" data-filter="brand" aria-pressed="false">Brand Identity</button>
+          </div>
+
+          <div class="projects-ledger" id="projects-ledger">
+            <!-- Featured Project 01: rawsrc -->
+            <article class="project-row is-featured reveal" data-category="ux" data-project-id="rawsrc">
+              <div class="project-visual">
+                <!-- Asset swap: replace with ../images/projects/rawsrc-hero.svg or live product screenshot -->
+                <svg viewBox="0 0 640 360" role="img" aria-label="Architectural diagram of rawsrc commodities marketplace">
+                  <rect width="640" height="360" fill="var(--surface-subtle)"/>
+                  <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360" stroke="var(--border)" stroke-width="1"/>
+                  <rect x="48" y="64" width="160" height="232" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <rect x="64" y="84" width="76" height="8" fill="var(--active-accent)"/>
+                  <rect x="64" y="108" width="128" height="10" fill="var(--border)"/>
+                  <rect x="64" y="130" width="96" height="10" fill="var(--border)"/>
+                  <rect x="64" y="232" width="128" height="40" fill="var(--active-accent)"/>
+                  <text x="128" y="257" text-anchor="middle" fill="var(--active-accent-text)" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">POST PRODUCE</text>
+                  <line x1="208" y1="180" x2="296" y2="180" stroke="var(--active-accent)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                  <circle cx="296" cy="180" r="5" fill="var(--active-accent)"/>
+                  <rect x="296" y="100" width="296" height="160" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <text x="320" y="146" fill="var(--text-primary)" font-family="Instrument Sans, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.5">100%</text>
+                  <text x="320" y="172" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11">CTA CONVERSION RATE</text>
+                  <line x1="320" y1="194" x2="568" y2="194" stroke="var(--border)" stroke-width="1"/>
+                  <text x="320" y="226" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">AAA+ CONTRAST</text>
+                  <text x="480" y="226" fill="var(--text-secondary)" font-family="JetBrains Mono, monospace" font-size="14">80% AGREE</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-cat">01 &middot; UX Design &amp; Development</span>
+                  <span>Commodities Marketplace</span>
+                </div>
+                <h3 class="project-title">rawsrc</h3>
+                <p class="project-outcome">80% user agreeability &middot; 100% CTA conversion &middot; AAA+ accessibility</p>
+                <p class="project-summary only-executive">
+                  Designed a transparent commodities marketplace bridging buyers and suppliers, earning an AAA+ contrast rating and lifting the primary POST action to 100% completion.
+                </p>
+                <p class="project-summary only-technical">
+                  Low-to-high-fidelity wireframe pipeline, WebAIM AAA+ token audit, standalone POST CTA hierarchy, and moderated usability tests across registration and produce listing flows.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Discovery Research</span>
+                  <span class="tag">WebAIM AAA+</span>
+                  <span class="tag">Usability Testing</span>
+                </div>
+                <button type="button" class="project-cta" data-open-project="rawsrc">
+                  Inspect Case Study
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 02: payall -->
+            <article class="project-row reveal" data-category="ux" data-project-id="payall">
+              <div class="project-visual">
+                <!-- Asset swap: replace with ../images/projects/payall-hero.svg or mobile screens -->
+                <svg viewBox="0 0 480 270" role="img" aria-label="Flow diagram of payall mobile payment app">
+                  <rect width="480" height="270" fill="var(--surface-subtle)"/>
+                  <rect x="44" y="42" width="108" height="186" rx="8" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <rect x="186" y="42" width="108" height="186" rx="8" fill="var(--surface)" stroke="var(--active-accent)" stroke-width="1.5"/>
+                  <rect x="328" y="42" width="108" height="186" rx="8" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <text x="98" y="138" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11">LOCATE</text>
+                  <text x="240" y="138" text-anchor="middle" fill="var(--active-accent)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">COMPARE</text>
+                  <text x="382" y="138" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11">PAY</text>
+                  <line x1="152" y1="135" x2="186" y2="135" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <line x1="294" y1="135" x2="328" y2="135" stroke="var(--active-accent)" stroke-width="1.25"/>
+                  <text x="240" y="252" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5">FLUTTER &middot; ANDROID &amp; IOS &middot; WEB</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-cat">02 &middot; Mobile App Design</span>
+                  <span>Community Payments</span>
+                </div>
+                <h3 class="project-title">payall</h3>
+                <p class="project-outcome">One app for local payments &middot; 3 core UX principles</p>
+                <p class="project-summary only-executive">
+                  Unified nearby shop discovery, item price comparison, and digital checkout into a single calm flow replacing multiple payment apps and physical wallets.
+                </p>
+                <p class="project-summary only-technical">
+                  MVP user-story mapping across proximity lookup, add-card onboarding, and price comparison; architected for cross-platform Flutter delivery (Android, iOS, Web).
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Flutter Target</span>
+                  <span class="tag">MVP Flows</span>
+                  <span class="tag">Prototyping</span>
+                </div>
+                <button type="button" class="project-cta" data-open-project="payall">
+                  Inspect Case Study
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 03: WENOTEK -->
+            <article class="project-row reveal" data-category="engineering" data-project-id="wenotek">
+              <div class="project-visual">
+                <!-- Asset swap: replace with ../images/projects/wenotek-hero.svg or cohort photos -->
+                <svg viewBox="0 0 480 270" role="img" aria-label="Three-pillar structure diagram for WENOTEK Training Platform">
+                  <rect width="480" height="270" fill="var(--surface-subtle)"/>
+                  <rect x="44" y="150" width="112" height="72" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <rect x="184" y="102" width="112" height="120" fill="var(--surface)" stroke="var(--active-accent)" stroke-width="1.5"/>
+                  <rect x="324" y="54" width="112" height="168" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <text x="100" y="191" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="11">WRITING</text>
+                  <text x="240" y="168" text-anchor="middle" fill="var(--active-accent)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">TRAINING</text>
+                  <text x="380" y="144" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="11">SYSTEMS</text>
+                  <text x="44" y="250" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500">300 YOUTH TRAINED IN FLUTTER &middot; E-VOTING APP</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-cat">03 &middot; Software Engineering</span>
+                  <span>2019&ndash;2020</span>
+                </div>
+                <h3 class="project-title">WENOTEK Training Platform</h3>
+                <p class="project-outcome">300 youth trained in Flutter &middot; Enterprise delivery &amp; docs</p>
+                <p class="project-summary only-executive">
+                  Combined enterprise software delivery, curriculum leadership, and technical documentation to upskill 300 young developers while shipping production client systems.
+                </p>
+                <p class="project-summary only-technical">
+                  Senior Engineer &amp; Trainer: Flutter curriculum architecture, e-voting application design, SEO/technical writing workflows, and repeatable engineering mentorship.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Flutter</span>
+                  <span class="tag">E-Voting Design</span>
+                  <span class="tag">Curriculum</span>
+                </div>
+                <button type="button" class="project-cta" data-open-project="wenotek">
+                  Inspect Case Study
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 04: AITI-KACE -->
+            <article class="project-row reveal" data-category="rd" data-project-id="aiti-kace">
+              <div class="project-visual">
+                <!-- Asset swap: replace with ../images/projects/aiti-kace-hero.svg or workshop media -->
+                <svg viewBox="0 0 480 270" role="img" aria-label="Network topology diagram for AITI-KACE Research and Development">
+                  <rect width="480" height="270" fill="var(--surface-subtle)"/>
+                  <line x1="120" y1="84" x2="240" y2="135" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <line x1="360" y1="84" x2="240" y2="135" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <line x1="120" y1="190" x2="240" y2="135" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <line x1="360" y1="190" x2="240" y2="135" stroke="var(--active-accent)" stroke-width="1.5"/>
+                  <circle cx="240" cy="135" r="28" fill="var(--surface)" stroke="var(--active-accent)" stroke-width="1.5"/>
+                  <text x="240" y="139" text-anchor="middle" fill="var(--active-accent)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">R&amp;D</text>
+                  <circle cx="120" cy="84" r="18" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <circle cx="360" cy="84" r="18" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <circle cx="120" cy="190" r="18" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <circle cx="360" cy="190" r="18" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.25"/>
+                  <text x="120" y="54" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">eTRANSFORM</text>
+                  <text x="360" y="54" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">WORLD BANK</text>
+                  <text x="120" y="228" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">STEMAIDE</text>
+                  <text x="360" y="228" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">IoT HUB</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-cat">04 &middot; Research &amp; Development</span>
+                  <span>National ICT Impact</span>
+                </div>
+                <h3 class="project-title">AITI-KACE Research &amp; Development</h3>
+                <p class="project-outcome">National digital capacity &middot; Donor-funded ICT programs</p>
+                <p class="project-summary only-executive">
+                  Delivered national teacher training under eTransform/World Bank and catalyzed ecosystem ventures including STEMAIDE Africa and IoT Network Hub Africa.
+                </p>
+                <p class="project-summary only-technical">
+                  HR systems engineering, nationwide UX needs assessments, train-the-trainer modules, and applied R&amp;D frameworks supporting Ghana's national ICT strategy.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">World Bank / eTransform</span>
+                  <span class="tag">UX Research</span>
+                  <span class="tag">HR Systems</span>
+                </div>
+                <button type="button" class="project-cta" data-open-project="aiti-kace">
+                  Inspect Case Study
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 05: Identity Design Lab -->
+            <article class="project-row reveal" data-category="brand" data-project-id="design-lab">
+              <div class="project-visual">
+                <!-- Asset swap: replace with ../images/projects/identity-design-lab-hero.svg -->
+                <svg viewBox="0 0 480 270" role="img" aria-label="Three monogram identity marks explored in Identity Design Lab">
+                  <rect width="480" height="270" fill="var(--surface-subtle)"/>
+                  <rect x="28" y="64" width="128" height="142" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+                  <rect x="176" y="64" width="128" height="142" fill="var(--surface)" stroke="var(--active-accent)" stroke-width="1.5"/>
+                  <rect x="324" y="64" width="128" height="142" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+                  <text x="92" y="144" text-anchor="middle" fill="var(--text-primary)" font-family="Instrument Sans, sans-serif" font-size="30" font-weight="700" letter-spacing="-2">PB</text>
+                  <text x="240" y="144" text-anchor="middle" fill="var(--text-primary)" font-family="Instrument Sans, sans-serif" font-size="36" font-weight="700" letter-spacing="-2">PB<tspan fill="var(--active-accent)">.</tspan></text>
+                  <text x="388" y="142" text-anchor="middle" fill="var(--text-primary)" font-family="JetBrains Mono, monospace" font-size="19" font-weight="600">&lt;PB/&gt;</text>
+                  <text x="92" y="232" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">01 REFORMER</text>
+                  <text x="240" y="232" text-anchor="middle" fill="var(--active-accent)" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">02 CLARITY *</text>
+                  <text x="388" y="232" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">03 ARCHITECT</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-cat">05 &middot; Brand Identity</span>
+                  <span>Programmatic SVG</span>
+                </div>
+                <h3 class="project-title">Identity Design Lab</h3>
+                <p class="project-outcome">3 concepts &middot; Psychometric alignment &middot; Selected: Absolute Clarity</p>
+                <p class="project-summary only-executive">
+                  Translated the "Creative Directing Reformer" profile into three visual philosophies, selecting the Swiss-minimal "Absolute Clarity" mark for timeless confidence.
+                </p>
+                <p class="project-summary only-technical">
+                  Vector-first SVG identity system designed for razor-sharp rendering from 16px favicon to large-format print. Test all three concepts live in the Design Lab below.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Swiss Style</span>
+                  <span class="tag">Raw SVG</span>
+                  <span class="tag">Design System</span>
+                </div>
+                <button type="button" class="project-cta" data-open-project="design-lab">
+                  Inspect Case Study
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="empty-state" id="projects-empty" hidden>
+            <p>No projects match this filter.</p>
+            <button type="button" class="btn btn-secondary" id="reset-filter" style="margin-top: var(--space-4)">Show all projects</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / Methodology -->
+      <section class="section" id="methodology" aria-labelledby="methodology-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">02 / Methodology</span>
+            <div class="section-title-group">
+              <h2 id="methodology-heading" class="section-title">How I Organize Chaos</h2>
+            </div>
+            <p class="section-lead">
+              Decisive execution backed by structured analysis, clear accountability, and team resilience.
+            </p>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-cell">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg>
+              </div>
+              <h3 class="pillar-title">Independent Thinker</h3>
+              <p class="pillar-copy">Original direction backed by field research and evidence—innovation grounded in practical constraints, never speculation.</p>
+            </article>
+            <article class="pillar-cell">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+              </div>
+              <h3 class="pillar-title">Rapid Organizer</h3>
+              <p class="pillar-copy">Turning ambiguous mandates into coherent systems, crisp documentation, and accountable milestones that teams can actually execute.</p>
+            </article>
+            <article class="pillar-cell">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </div>
+              <h3 class="pillar-title">Systematic Problem Solver</h3>
+              <p class="pillar-copy">Breaking complex socio-technical challenges into testable components where every architectural trade-off carries a clear rationale.</p>
+            </article>
+          </div>
+
+          <div class="mission-band reveal">
+            <div class="mission-intro">
+              <h3 class="project-title" style="margin-bottom: var(--space-3)">Commitment to Team Mission</h3>
+              <p class="project-summary">Exceptional outcomes come from reliable teams. What collaborators consistently count on during high-stakes delivery:</p>
+            </div>
+            <ul class="mission-list">
+              <li class="mission-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <span>Steady anchor during complex, ambiguous project phases</span>
+              </li>
+              <li class="mission-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <span>Takes accountability and shields team members from blame</span>
+              </li>
+              <li class="mission-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <span>Holds quality standards firm while staying pragmatically adaptable</span>
+              </li>
+              <li class="mission-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <span>Reliable executor who ships on committed timescales</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / Interactive Identity Design Lab -->
+      <section class="section" id="design-lab" aria-labelledby="lab-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">03 / Design Lab</span>
+            <div class="section-title-group">
+              <h2 id="lab-heading" class="section-title">Identity System Concepts</h2>
+            </div>
+            <p class="section-lead">
+              Three programmed vector directions built to express Executive order and Technical architecture.
+            </p>
+          </div>
+
+          <div class="lab-layout reveal">
+            <div class="lab-tabs" role="group" aria-label="Brand identity concepts">
+              <button type="button" class="lab-tab" data-concept="reformer" aria-pressed="false">
+                <div class="lab-tab-top">
+                  <span class="lab-tab-index">01</span>
+                </div>
+                <span class="lab-tab-title">The Structural Reformer</span>
+                <span class="lab-tab-philosophy">Order from Chaos &middot; Shared architectural stroke</span>
+              </button>
+
+              <button type="button" class="lab-tab" data-concept="clarity" aria-pressed="true">
+                <div class="lab-tab-top">
+                  <span class="lab-tab-index">02</span>
+                  <span class="lab-badge">Selected</span>
+                </div>
+                <span class="lab-tab-title">Absolute Clarity</span>
+                <span class="lab-tab-philosophy">The Content is the Interface &middot; Swiss Style</span>
+              </button>
+
+              <button type="button" class="lab-tab" data-concept="architect" aria-pressed="false">
+                <div class="lab-tab-top">
+                  <span class="lab-tab-index">03</span>
+                </div>
+                <span class="lab-tab-title">The Digital Architect</span>
+                <span class="lab-tab-philosophy">Code as Art &middot; Angle-bracket monogram</span>
+              </button>
+            </div>
+
+            <div class="lab-stage" aria-live="polite">
+              <div class="lab-canvas" id="lab-canvas">
+                <!-- Populated dynamically from clean SVG presets in app.js -->
+              </div>
+              <div class="lab-caption">
+                <div>
+                  <h3 class="project-title" id="lab-stage-title" style="margin-bottom: var(--space-2)">Absolute Clarity</h3>
+                  <p class="lab-caption-text" id="lab-stage-desc">No symbols, no metaphors. Just the initials and name presented with disciplined Swiss spacing and an authoritative signal-red period. Legible from 16px favicon to exhibition print.</p>
+                </div>
+                <button type="button" class="btn btn-secondary" id="copy-svg-btn">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span id="copy-svg-label">Copy SVG</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / About & Curriculum Vitae -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">04 / About &amp; CV</span>
+            <div class="section-title-group">
+              <h2 id="about-heading" class="section-title">Experience &amp; Arsenal</h2>
+            </div>
+            <p class="section-lead">
+              CEO of STEMAIDE Africa, 3&times; founder across EdTech, AgriTech, and FinTech, and donor-program UX consultant.
+            </p>
+          </div>
+
+          <div class="about-grid reveal">
+            <div class="about-bio">
+              <div>
+                <h3 class="sub-heading">Highlights</h3>
+                <p class="prose" style="color: var(--text-secondary)">
+                  Over 7 years spanning ICT, UX research, software engineering, and capacity building—including 3+ years designing AI-powered tools and adaptive learning platforms. Collaborated on initiatives supported by the World Bank, UNESCO, UNDP, Brave, Girl Up, and Vodafone Ghana Foundation.
+                </p>
+              </div>
+
+              <div>
+                <h3 class="sub-heading">Education &amp; Credentials</h3>
+                <ul class="mission-list" style="grid-template-columns: 1fr;">
+                  <li class="mission-item"><span class="mono tabular" style="min-width: 40px; color: var(--text-muted)">2025</span><span>Equitable Makerspaces &mdash; UCL via FutureLearn</span></li>
+                  <li class="mission-item"><span class="mono tabular" style="min-width: 40px; color: var(--text-muted)">2021</span><span>UX Design Nanodegree &mdash; Udacity</span></li>
+                  <li class="mission-item"><span class="mono tabular" style="min-width: 40px; color: var(--text-muted)">2021</span><span>Google UX Design Certificate &mdash; Coursera</span></li>
+                  <li class="mission-item"><span class="mono tabular" style="min-width: 40px; color: var(--text-muted)">2018</span><span>Network Information Security &mdash; AITI-KACE</span></li>
+                  <li class="mission-item"><span class="mono tabular" style="min-width: 40px; color: var(--text-muted)">2016</span><span>BSc (Hons) Business Information Technology &mdash; Staffordshire University (Adjunct)</span></li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="sub-heading">Languages</h3>
+                <div class="arsenal-list">
+                  <span class="tag">English (Native)</span>
+                  <span class="tag">Akan / Twi (Fluent)</span>
+                  <span class="tag">French (Conversational)</span>
+                  <span class="tag">German (Basic)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-history">
+              <h3 class="sub-heading">Career History</h3>
+              <div class="timeline">
+                <article class="timeline-row">
+                  <span class="timeline-date">2022 &mdash; Present</span>
+                  <div>
+                    <h4 class="timeline-role">CEO / Co-Founder</h4>
+                    <div class="timeline-org">STEMAIDE Africa</div>
+                    <p class="timeline-desc">Building AI-integrated learning kits and STEM curriculum, leading scale-up strategy, team capacity building, and policy advocacy for digital inclusion and gender equity.</p>
+                  </div>
+                </article>
+                <article class="timeline-row">
+                  <span class="timeline-date">2023 &mdash; Present</span>
+                  <div>
+                    <h4 class="timeline-role">UX Consultant Expert</h4>
+                    <div class="timeline-org">GFA Consulting Group GmbH</div>
+                    <p class="timeline-desc">User testing and adaptation of digital solutions for informal micro-entrepreneurs in Ghana, plus gap analyses and content strategy for Digital Transformation Unit programs.</p>
+                  </div>
+                </article>
+                <article class="timeline-row">
+                  <span class="timeline-date">2021 &mdash; Present</span>
+                  <div>
+                    <h4 class="timeline-role">Independent UI/UX Specialist</h4>
+                    <div class="timeline-org">Various Clients (incl. AITI-KACE)</div>
+                    <p class="timeline-desc">Leading nationwide UX research synthesis, identifying digital skills demand among underserved communities, and training content development teams.</p>
+                  </div>
+                </article>
+                <article class="timeline-row">
+                  <span class="timeline-date">2019 &mdash; 2020</span>
+                  <div>
+                    <h4 class="timeline-role">Senior Software Engineer / Trainer</h4>
+                    <div class="timeline-org">WENOTEK</div>
+                    <p class="timeline-desc">Trained 300 youth in Flutter mobile app development, led e-voting app design, and produced SEO and digital marketing documentation.</p>
+                  </div>
+                </article>
+                <article class="timeline-row">
+                  <span class="timeline-date">2017 &mdash; 2019</span>
+                  <div>
+                    <h4 class="timeline-role">Software Developer / Lead Trainer</h4>
+                    <div class="timeline-org">Kofi Annan ICT Centre (AITI-KACE)</div>
+                    <p class="timeline-desc">Delivered digital teacher training (eTransform / World Bank), developed internal HR systems, and contributed to national ICT strategy initiatives.</p>
+                  </div>
+                </article>
+                <article class="timeline-row">
+                  <span class="timeline-date">2015 &mdash; 2016</span>
+                  <div>
+                    <h4 class="timeline-role">UX Writer / Content Strategist</h4>
+                    <div class="timeline-org">RightCom</div>
+                    <p class="timeline-desc">Led technical writing and UX copy across digital platforms, sharpening product documentation and user clarity.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="arsenal-grid reveal">
+            <div>
+              <h3 class="sub-heading">Languages</h3>
+              <div class="arsenal-list">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+                <span class="tag">Dart</span><span class="tag">PHP</span><span class="tag">Python</span>
+                <span class="tag">Java</span><span class="tag">ASP.NET</span>
+              </div>
+            </div>
+            <div>
+              <h3 class="sub-heading">Capabilities</h3>
+              <div class="arsenal-list">
+                <span class="tag">UX Research</span><span class="tag">Wireframing</span><span class="tag">Prototyping</span>
+                <span class="tag">Curriculum Creation</span><span class="tag">Data Analysis</span><span class="tag">Cybersecurity</span>
+                <span class="tag">SEO</span>
+              </div>
+            </div>
+            <div>
+              <h3 class="sub-heading">Tools &amp; Platforms</h3>
+              <div class="arsenal-list">
+                <span class="tag">Figma</span><span class="tag">VS Code</span><span class="tag">Cursor</span>
+                <span class="tag">Android Studio</span><span class="tag">Postman</span><span class="tag">GitHub</span>
+                <span class="tag">Webflow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / Insights -->
+      <section class="section" id="insights" aria-labelledby="insights-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">05 / Insights</span>
+            <div class="section-title-group">
+              <h2 id="insights-heading" class="section-title">Strategic Thinking</h2>
+            </div>
+            <p class="section-lead">
+              Notes from the intersection of design systems, engineering trade-offs, and measurable business outcomes.
+            </p>
+          </div>
+
+          <article class="insight-feature reveal">
+            <div class="insight-meta">
+              <span class="tabular">2026-02-06</span>
+              <span class="project-cat">Design Systems</span>
+              <span>4 min read</span>
+            </div>
+            <div class="insight-body">
+              <h3 class="insight-title">The Architecture of a Dual Personality</h3>
+              <p class="insight-excerpt">
+                Recruiters look for ROI and leadership signals; engineers look for state architecture and code. Here is how one mode switch lets a portfolio speak both languages without noise.
+              </p>
+            </div>
+            <div class="insight-action">
+              <button type="button" class="btn btn-secondary" id="open-insight-btn">
+                Read Essay
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 06 / Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">06 / Contact</span>
+            <div class="section-title-group">
+              <h2 id="contact-heading" class="section-title">Let's Work Together</h2>
+            </div>
+            <p class="section-lead">
+              Be clear about expectations and timescales. Typical response within 24&ndash;48 hours.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <div class="contact-info">
+              <div class="info-list">
+                <div class="info-row">
+                  <span class="info-label">Email</span>
+                  <a href="mailto:maprincegee@gmail.com" class="info-link">maprincegee@gmail.com</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">GitHub</span>
+                  <a href="https://github.com/xdagee" target="_blank" rel="noopener noreferrer" class="info-link">github.com/xdagee</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/prince-boateng-asare" target="_blank" rel="noopener noreferrer" class="info-link">in/prince-boateng-asare</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">Availability</span>
+                  <span class="status-dot-wrap" style="font-size: var(--text-sm)">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open for engagements
+                  </span>
+                </div>
+              </div>
+              <p class="form-note">
+                Affiliations: Vice President, IoT Network Hub &middot; Ghana STEM Network &middot; Ghana Edtech Alliance &middot; Ghana Hubs Network.
+              </p>
+            </div>
+
+            <div class="contact-form-wrap">
+              <form id="contact-form" class="form-grid" novalidate>
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="contact-name">Name *</label>
+                    <input type="text" id="contact-name" name="name" class="control" required autocomplete="name" minlength="2" data-error="error-name">
+                    <div id="error-name" class="error-msg">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+                      <span>Enter your name (at least 2 characters).</span>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="contact-email">Email *</label>
+                    <input type="email" id="contact-email" name="email" class="control" required autocomplete="email" data-error="error-email">
+                    <div id="error-email" class="error-msg">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+                      <span>Enter an email address like you@company.com.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="contact-type">Project Type</label>
+                    <select id="contact-type" name="project" class="control">
+                      <option value="">Select a type</option>
+                      <option value="web-app">Web Application</option>
+                      <option value="mobile-app">Mobile Application</option>
+                      <option value="consulting">Technical Consulting</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="contact-timeline">Expected Timeline</label>
+                    <select id="contact-timeline" name="timeline" class="control">
+                      <option value="">Select timeline</option>
+                      <option value="asap">ASAP</option>
+                      <option value="1-month">1 Month</option>
+                      <option value="3-months">3 Months</option>
+                      <option value="6-months">6+ Months</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contact-message">Project Details *</label>
+                  <span id="message-hint" class="hint">Include goals, scope, and target deadline.</span>
+                  <textarea id="contact-message" name="message" class="control" required minlength="15" aria-describedby="message-hint" data-error="error-message" placeholder="Outline the problem, deliverables, and timeline..."></textarea>
+                  <div id="error-message" class="error-msg">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+                    <span>Provide at least 15 characters describing your project.</span>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="contact-submit" style="width: 100%">
+                  <span id="contact-submit-label">Send Message</span>
+                </button>
+                <p class="form-note">Local preview mode: submitting simulates validation and confirmation without sending external email.</p>
+              </form>
+
+              <div id="contact-success" class="form-success" hidden tabindex="-1">
+                <div class="form-success-title">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                  Inquiry captured (preview)
+                </div>
+                <p id="contact-success-summary" style="color: var(--text-secondary); font-size: var(--text-sm)"></p>
+                <button type="button" class="btn btn-secondary" id="contact-reset" style="justify-self: start">Send another inquiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span class="brand-monogram" style="font-size: 1.25rem">PB<span class="brand-period">.</span></span>
+          <p class="footer-copy" style="margin-top: var(--space-1)">&copy; 2026 Prince Boateng Asare &middot; Standalone Redesign Preview</p>
+        </div>
+        <nav class="footer-links" aria-label="Social and external links">
+          <a class="footer-link" href="https://github.com/xdagee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="footer-link" href="https://www.linkedin.com/in/prince-boateng-asare" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="footer-link" href="https://x.com/iamprinceba" target="_blank" rel="noopener noreferrer">X</a>
+          <a class="footer-link" href="https://www.instagram.com/iamprinceba" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="footer-link" href="../resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Native <dialog> Drawer: Case Study Inspector -->
+  <dialog class="drawer" id="project-dialog" closedby="any" aria-labelledby="project-dialog-title">
+    <div class="drawer-header">
+      <span class="drawer-eyebrow" id="project-dialog-cat">Case Study</span>
+      <button type="button" class="icon-btn" id="project-dialog-close" aria-label="Close case study drawer">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="project-dialog-body"></div>
+    <div class="drawer-footer">
+      <a href="#contact" class="btn btn-primary" id="project-dialog-cta">Discuss a Similar Project</a>
+      <button type="button" class="btn btn-secondary" data-close-dialog="project-dialog">Close</button>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog> Drawer: Insights Essay Reader -->
+  <dialog class="drawer" id="insight-dialog" closedby="any" aria-labelledby="insight-dialog-title">
+    <div class="drawer-header">
+      <span class="drawer-eyebrow">Design Systems &middot; 2026-02-06</span>
+      <button type="button" class="icon-btn" id="insight-dialog-close" aria-label="Close essay reader">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <h2 id="insight-dialog-title" class="drawer-title">The Architecture of a Dual Personality</h2>
+      <p class="prose" style="color: var(--text-secondary)">
+        When I set out to build my portfolio, I faced a common dilemma for senior engineers: who am I optimizing for? Recruiters want measurable outcomes, ROI, and leadership signals—the Executive view. Fellow engineers want to inspect code, architecture decisions, and the metal—the Technical view.
+      </p>
+      <div class="drawer-section">
+        <h3>The Solution: Mode Switching</h3>
+        <p>Instead of compromising, the portfolio supports both perspectives through a global state pivot driving type roles, accent tokens, and surface content.</p>
+        <pre class="code-preview" id="essay-code"><code><span class="code-cm">// src/store/personality.ts</span>
+<span class="code-kw">export const</span> usePersonalityStore = create&lt;PersonalityState&gt;()(
+  persist(
+    (set, get) =&gt; ({
+      mode: <span class="code-kw">'EXECUTIVE'</span>,
+      toggleMode: () =&gt; {
+        <span class="code-kw">const</span> newMode = get().mode === <span class="code-kw">'EXECUTIVE'</span> ? <span class="code-kw">'TECHNICAL'</span> : <span class="code-kw">'EXECUTIVE'</span>;
+        set({ mode: newMode });
+      },
+    }),
+    <span class="code-cm">// ... middleware</span>
+  )
+);</code></pre>
+        <button type="button" class="btn btn-secondary" id="copy-essay-code" style="justify-self: start; margin-top: var(--space-2)">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span id="copy-essay-label">Copy snippet</span>
+        </button>
+      </div>
+      <div class="drawer-section">
+        <h3>Why This Matters</h3>
+        <p>This isn't a visual gimmick—it demonstrates empathy for the reader. By asking what lens you need, the interface removes noise and surfaces the right evidence immediately.</p>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary" data-close-dialog="insight-dialog">Close Reader</button>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog> Drawer: Mobile Navigation -->
+  <dialog class="drawer" id="mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="drawer-header">
+      <h2 id="mobile-nav-title" class="drawer-eyebrow" style="font-size: var(--text-xs)">Navigation</h2>
+      <button type="button" class="icon-btn" id="mobile-nav-close" aria-label="Close navigation menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a class="mobile-nav-link" href="#work">Selected Work <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">01</span></a>
+        <a class="mobile-nav-link" href="#methodology">Methodology <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">02</span></a>
+        <a class="mobile-nav-link" href="#design-lab">Design Lab <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">03</span></a>
+        <a class="mobile-nav-link" href="#about">About &amp; CV <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">04</span></a>
+        <a class="mobile-nav-link" href="#insights">Insights <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">05</span></a>
+        <a class="mobile-nav-link" href="#contact">Contact <span class="mono" style="font-size: var(--text-xs); color: var(--text-muted)">06</span></a>
+      </nav>
+    </div>
+  </dialog>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

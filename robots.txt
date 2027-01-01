@@ -1,12 +1,4 @@
-# Staging protection (defense-in-depth).
-# Primary protection lives in <meta name="robots" content="noindex, nofollow">
-# inside /preview/index.html.
-# NOTE: If you ever rely on Disallow alone, crawlers cannot fetch the page to
-# read its noindex directive — keep Allow on /preview/ only if you want Google
-# to immediately drop an already-indexed staging URL; otherwise keep Disallow
-# to prevent crawling altogether before any URL is indexed.
 User-agent: *
 Allow: /
-Disallow: /preview/
 
 Sitemap: https://xdagee.github.io/sitemap.xml

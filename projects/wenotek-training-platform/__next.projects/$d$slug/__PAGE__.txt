@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:I[30154,["/_next/static/chunks/4596b34eb1339a26.js","/_next/static/chunks/d77e0486d191031d.js","/_next/static/chunks/ab61375a12ea2891.js"],"ProjectDetail"]
+2:I[30154,["/_next/static/chunks/d7ae6972c94226a3.js","/_next/static/chunks/d77e0486d191031d.js","/_next/static/chunks/e36fa9c8f404c126.js"],"ProjectDetail"]
 4:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
 5:"$Sreact.suspense"
 3:T799,<pre class="shiki github-dark" style="background-color:#24292e;color:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6A737D">// Tech Stack Expertise</span></span>
@@ -8,5 +8,5 @@
 <span class="line"><span style="color:#E1E4E8">  web: [</span><span style="color:#9ECBFF">"HTML"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"CSS"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"Modern Frameworks"</span><span style="color:#E1E4E8">],</span></span>
 <span class="line"><span style="color:#E1E4E8">  tools: [</span><span style="color:#9ECBFF">"DBMS"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"VCS"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"IDEs"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"CAD"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"CI Tools"</span><span style="color:#E1E4E8">],</span></span>
 <span class="line"><span style="color:#E1E4E8">  platforms: [</span><span style="color:#9ECBFF">"Low-code"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"Collaborative Tools"</span><span style="color:#E1E4E8">],</span></span>
-<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>0:{"buildId":"lZJaxZUzrlwQIMcX0VunY","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"wenotek-training-platform","highlightedCodeHtml":"$3"}],[["$","script","script-0",{"src":"/_next/static/chunks/ab61375a12ea2891.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+<span class="line"><span style="color:#E1E4E8">};</span></span></code></pre>0:{"buildId":"P2Jom9qdbwoSJYM0VOwpz","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"wenotek-training-platform","highlightedCodeHtml":"$3"}],[["$","script","script-0",{"src":"/_next/static/chunks/e36fa9c8f404c126.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
 6:null
